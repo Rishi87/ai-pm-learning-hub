@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive AI PM learning dashboards with embedded Jane Street Socratic tutors."
+    />
+    <title>AI PM Learning Hub</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1815'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-size='13' fill='%23f8f5ef' font-family='Georgia,serif'%3EPM%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f8f5ef;
+        --surface-hover: #f2ede4;
+        --text: #1a1815;
+        --muted: #655f56;
+        --line: #e2dbd0;
+        --sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        --serif: "Newsreader", Georgia, serif;
+        --mono: "IBM Plex Mono", ui-monospace, monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #131210;
+          --surface-hover: #211f1b;
+          --text: #f0ebe2;
+          --muted: #9f988d;
+          --line: #2d2a25;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background: var(--bg);
+        color: var(--text);
+        font-family: var(--sans);
+        font-size: 16.5px;
+        line-height: 1.58;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        width: min(760px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 56px 0 64px;
+        flex: 1;
+      }
+      h1 {
+        font-family: var(--serif);
+        font-size: clamp(2rem, 4vw, 2.55rem);
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        margin: 0 0 28px;
+      }
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        border-top: 1px solid var(--line);
+      }
+      a {
+        display: grid;
+        grid-template-columns: 32px 1fr auto;
+        gap: 14px;
+        align-items: baseline;
+        padding: 20px 8px;
+        border-bottom: 1px solid var(--line);
+        text-decoration: none;
+        color: inherit;
+        transition: background-color 140ms ease;
+      }
+      a:hover { background: var(--surface-hover); }
+      .idx {
+        font-family: var(--mono);
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .title {
+        font-family: var(--serif);
+        font-size: 1.28rem;
+        font-weight: 500;
+        display: block;
+      }
+      .meta {
+        display: block;
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+      .chev {
+        color: var(--muted);
+        transition: transform 140ms ease, color 140ms ease;
+      }
+      a:hover .chev { color: var(--text); transform: translateX(2px); }
+      footer {
+        width: min(760px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 22px 0 36px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>AI PM Learning Hub</h1>
+      <ul>
+        <li>
+          <a href="./sprint/">
+            <span class="idx">01</span>
+            <span>
+              <span class="title">3-Day AI PM Sprint: Agents, Skills &amp; Evals</span>
+              <span class="meta">4 interactive PM labs · 25 real repo traces · 8-competency Socratic tutor</span>
+            </span>
+            <span class="chev" aria-hidden="true">&gt;</span>
+          </a>
+        </li>
+        <li>
+          <a href="./addy/">
+            <span class="idx">02</span>
+            <span>
+              <span class="title">Addy Osmani: 7 Posts Reader &amp; Socratic Tutor</span>
+              <span class="meta">Verbatim editorial reader · Grounded search · Kevin Xo AI PM retrofit</span>
+            </span>
+            <span class="chev" aria-hidden="true">&gt;</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+    <footer>Curated and built by Rishi Devarakonda for AI PM mastery.</footer>
+  </body>
+</html>
